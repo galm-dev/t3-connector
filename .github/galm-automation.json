@@ -1,0 +1,12 @@
+{
+  "base": "main",
+  "reviewer": true,
+  "pr_updater": true,
+  "auto_fix": true,
+  "auto_merge": true,
+  "verify": [
+    "pnpm install --frozen-lockfile",
+    "pnpm test",
+    "pnpm run test:package"
+  ]
+}
